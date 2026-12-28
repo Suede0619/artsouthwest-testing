@@ -6,6 +6,8 @@ Choose the number in your invitation. Open the guide for instructions and use **
 
 Use the practice sites linked in your guide. Use fictional information and test payments only. This repository is public. Send your finished form privately to the person who invited you. Keep account details, sign-in codes and screenshots with personal information out of your report.
 
+**Testing a business listing?** In guide 01, check any photos, menus and offers as a visitor. In guide 05, use the event form without claiming a venue. Only reviewers with a separate invitation should follow the [business listing exercise](https://docs.artsouthwest.com/listing-test/). Wait for an assigned practice listing and inbox. Never claim a real business.
+
 | Guide | What to try | Form | Blank copy |
 |---|---|---|---|
 | [01 Route planner](https://suede0619.github.io/sw-arts-website/team-review/01-route-planner.html) | Plan two days and check the maps and visit order. | [Fill online](https://suede0619.github.io/sw-arts-website/team-review/form.html?guide=01-route-planner) | [PDF](forms/01-route-planner.pdf) |
