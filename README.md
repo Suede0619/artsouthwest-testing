@@ -4,7 +4,7 @@
 
 Choose the number in your invitation. Open the guide for instructions and use **Fill online** to record your results. Download your answers before closing the tab. To work offline, download a blank PDF and open it in a PDF reader.
 
-Use the practice sites linked in your guide. Use fictional information and test payments only. This repository is public. Send your finished form privately to the person who invited you. Keep account details, sign-in codes and screenshots with personal information out of your report.
+Use the practice sites linked in your guide. Use fictional information and test payments only. This repository is public. Send your finished form privately to the person who invited you. Keep account details, sign-in links and screenshots with personal information out of your report.
 
 **Testing a business listing?** Guide 01 checks the gallery finder. Guide 02 tries **Request a Listing** for experiences, dining and lodging. Stay signed out and leave those forms blank. Guide 05 uses **Submit an Event** without claiming a venue.
 
