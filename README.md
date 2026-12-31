@@ -6,7 +6,9 @@ Choose the number in your invitation. Open the guide for instructions and use **
 
 Use the practice sites linked in your guide. Use fictional information and test payments only. This repository is public. Send your finished form privately to the person who invited you. Keep account details, sign-in codes and screenshots with personal information out of your report.
 
-**Testing a business listing?** In guide 01, check any photos, menus and offers as a visitor. In guide 05, use the event form without claiming a venue. Only reviewers with a separate invitation should follow the [business listing exercise](https://docs.artsouthwest.com/listing-test/). Wait for an assigned practice listing and inbox. Never claim a real business.
+**Testing a business listing?** Guide 01 checks the gallery finder. Guide 02 tries **Request a Listing** for experiences, dining and lodging. Stay signed out and leave those forms blank. Guide 05 uses **Submit an Event** without claiming a venue.
+
+**By separate invitation only.** Wait for an isolated sample, a practice inbox and a cleanup plan. Use [V1–V6 for an existing listing](https://docs.artsouthwest.com/listing-test/), [LR1–LR4 for a new listing](https://docs.artsouthwest.com/listing-test/#test-a-new-listing-request) or [GY1–GY5 for gallery sales](https://docs.artsouthwest.com/listing-test/#test-gallery-sales-separately). Never claim a real business. Download any existing answers before refreshing your form.
 
 | Guide | What to try | Form | Blank copy |
 |---|---|---|---|
